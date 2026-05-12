@@ -1,0 +1,17 @@
+{
+  "name": "qa-engineer-assignment-part-2",
+  "version": "1.0.0",
+  "description": "QA Engineer Assignment Part 2 - Demo web app and Playwright automation",
+  "scripts": {
+  "start": "vite ./app --host 127.0.0.1 --port 5173",
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:ui": "playwright test --ui",
+  "report": "playwright show-report"
+},
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "vite": "^5.4.10",
+    "typescript": "^5.6.3"
+  }
+}
